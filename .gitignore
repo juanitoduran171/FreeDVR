@@ -1,0 +1,32 @@
+# ---- Proprietary / copyrighted vendor material: NEVER commit ----
+# Firmware images and anything carved or decrypted out of them.
+# (anchored to repo root so they don't match tools/app, tools/rootfs, etc.)
+*.dav
+digicap*
+/firmware/
+/_extracted/
+/work/
+/rootfs/
+app.img
+*.img
+*.uImage*
+vmlinux.bin
+vmlinux*
+ramdisk*
+kernel.uImage*
+hicore
+*.ko
+# Extracted key material / dumps
+*.key
+keyschedule*
+sptrans*
+*.dump
+*.bin
+
+# ---- Build / scratch ----
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.venv/
+venv/
